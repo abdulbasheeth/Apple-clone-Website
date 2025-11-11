@@ -1,0 +1,24 @@
+{
+  "files": {
+    "main.css": "/Apple-clone-Website/static/css/main.1e9744a3.css",
+    "main.js": "/Apple-clone-Website/static/js/main.d73003c7.js",
+    "static/media/trade.jpeg": "/Apple-clone-Website/static/media/trade.f2707432fe97b900660b.jpeg",
+    "static/media/m4.jpeg": "/Apple-clone-Website/static/media/m4.d4ec5b617e50ecb651dc.jpeg",
+    "static/media/watchs.jpeg": "/Apple-clone-Website/static/media/watchs.6616928537c1ae01e104.jpeg",
+    "static/media/iphone1.jpeg": "/Apple-clone-Website/static/media/iphone1.05b68f30baa479799e6f.jpeg",
+    "static/media/watch.jpeg": "/Apple-clone-Website/static/media/watch.9da6a237481c183c18bb.jpeg",
+    "static/media/ipad.jpeg": "/Apple-clone-Website/static/media/ipad.07062ba57e844c8cb357.jpeg",
+    "static/media/airpods.jpeg": "/Apple-clone-Website/static/media/airpods.694e9739e69b7d368237.jpeg",
+    "static/media/iphoneslide.jpeg": "/Apple-clone-Website/static/media/iphoneslide.f3273edf7953bb2c1baa.jpeg",
+    "static/media/macbook.jpeg": "/Apple-clone-Website/static/media/macbook.85af0725034cc0175de8.jpeg",
+    "static/media/iphoneairslide .jpeg": "/Apple-clone-Website/static/media/iphoneairslide .466b6b3bf07ae24ff6a1.jpeg",
+    "static/media/iphoneair.jpeg": "/Apple-clone-Website/static/media/iphoneair.58594097cd6399b183ee.jpeg",
+    "index.html": "/Apple-clone-Website/index.html",
+    "main.1e9744a3.css.map": "/Apple-clone-Website/static/css/main.1e9744a3.css.map",
+    "main.d73003c7.js.map": "/Apple-clone-Website/static/js/main.d73003c7.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.1e9744a3.css",
+    "static/js/main.d73003c7.js"
+  ]
+}
